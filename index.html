@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بوصلة قيادية | فريق زيارات Mix إطعام</title>
+<meta name="claude:search" content="موقع تفاعلي عربي لبوصلة قيادية لفريق زيارات Mix إطعام. بوصلة متحركة بخمس محطات: الرؤية والقواعد والأدوات والميثاق وخطة الانطلاق. يشبه دليل قيم الفريق وميثاقه بتصميم داكن وذهبي.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@500&display=swap">
+<style>
+:root{--bg:#1c2b33;--bg2:#27404a;--gold:var(--ac);--ac:#8fb5c9;--tx:#f4efe6;--mut:#b7c9cc;--mint:#9cc9b8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 50% 0,#14625f,var(--bg) 62%) fixed;color:var(--tx);font-family:"Tajawal","Segoe UI",Tahoma,sans-serif;font-weight:500;font-size:17px;line-height:1.9;overflow-x:hidden}
+.stars{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 20% 30%,#fff8,transparent),radial-gradient(1.5px 1.5px at 70% 20%,#fff6,transparent),radial-gradient(1.5px 1.5px at 40% 80%,#fff5,transparent),radial-gradient(1.5px 1.5px at 85% 65%,#fff7,transparent);animation:tw 5s infinite alternate}
+@keyframes tw{to{opacity:.3}}
+header{text-align:center;padding:28px 16px 0;position:relative}
+h1{margin:0;font-family:"Reem Kufi","Tajawal",sans-serif;font-weight:700;font-size:clamp(34px,7vw,60px);background:linear-gradient(90deg,#ffb347,#fff6e6,#5eead4,#ffb347);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}@keyframes sh{to{background-position:-300% 0}}
+header p{margin:4px 0 0;color:var(--mut)}
+.wrap{max-width:900px;margin:auto;padding:0 16px 60px;position:relative}
+#compass{display:block;width:min(88vw,420px);margin:10px auto;overflow:visible}
+.ring{transform-origin:200px 200px;animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#needle{transform-origin:200px 200px;transition:transform 1.4s cubic-bezier(.3,1.5,.5,1)}
+.st{cursor:pointer}
+.st circle{fill:var(--bg2);stroke:var(--gold);stroke-width:2;transition:.3s}
+.st text{fill:var(--tx);font-size:13px;font-weight:700;text-anchor:middle;font-family:inherit}
+.st:hover circle,.st.on circle{fill:var(--gold)}
+.st.on text,.st:hover text{fill:#0b1426}
+.st.on circle{filter:drop-shadow(0 0 8px var(--gold))}
+#panel{background:#13213bcc;border:1px solid #e8b94a44;border-radius:20px;padding:22px;min-height:200px;animation:in .7s}
+@keyframes in{from{opacity:0;transform:translateY(24px)}}
+h2{font-family:"Reem Kufi","Tajawal",sans-serif;font-weight:700;color:var(--gold);margin:0 0 14px;font-size:clamp(26px,5vw,38px);line-height:1.4;text-shadow:0 0 22px #ffb34766;border-bottom:2px solid #5eead455;padding-bottom:8px}
+h3{font-family:"Reem Kufi","Tajawal",sans-serif;font-weight:700;color:var(--gold);margin:0 0 4px;font-size:21px}
+.q{color:var(--mut);margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{background:#0b1426aa;border:1px solid #ffffff1a;border-radius:14px;padding:14px;cursor:pointer;transition:.3s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card ul{margin:6px 0 0;padding-inline-start:18px;color:var(--mut);font-size:14px;display:none}
+.card.open ul{display:block;animation:in .4s}
+.card small{color:var(--mut)}
+.chips span{display:inline-block;background:#e8b94a22;border:1px solid #e8b94a55;border-radius:20px;padding:1px 12px;margin:3px;font-size:14px}
+.rule{display:flex;gap:12px;align-items:flex-start;margin:8px 0;opacity:0;animation:in .6s forwards}
+.rule b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#0b1426;display:grid;place-items:center}
+.pledge{text-align:center;font-size:18px;color:var(--gold);margin-top:16px}
+footer{text-align:center;color:var(--mut);padding:20px}
+#panel{background:#0d3f40cc;border:1px solid #5eead44d;backdrop-filter:blur(6px)}
+.card{background:#062a2caa;border-color:#5eead433;animation:pop .7s cubic-bezier(.2,.9,.3,1.3) backwards;animation-delay:calc(var(--i,0)*90ms)}
+.card:hover{border-color:var(--gold);box-shadow:0 8px 24px #ffb34726}
+.chips span{background:#5eead41f;border-color:#5eead466;animation:pop .5s backwards;animation-delay:calc(var(--c,0)*60ms + 250ms)}
+.rule b{background:linear-gradient(135deg,#ffb347,#ff7a59);color:#062a2c;font-family:"Reem Kufi",sans-serif;font-size:19px}
+.rule:nth-child(odd){animation:sr .7s cubic-bezier(.2,.8,.2,1) forwards}
+.rule:nth-child(even){animation:sl .7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes sr{from{opacity:0;transform:translateX(70px)}to{opacity:1;transform:none}}
+@keyframes sl{from{opacity:0;transform:translateX(-70px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.7) rotate(-5deg)}to{opacity:1;transform:none}}
+.w{display:inline-block;opacity:0;transform:translateY(16px) scale(.85);filter:blur(7px);animation:wd .65s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes wd{to{opacity:1;transform:none;filter:none}}
+.pledge{color:var(--mint);font-family:"Reem Kufi",sans-serif;font-size:21px}
+.st circle{stroke:#5eead4;fill:#0d3f40}
+.st:hover circle,.st.on circle{fill:#ffb347;stroke:#ffb347}
+.st.on text,.st:hover text{fill:#062a2c}
+.st text{font-family:"Reem Kufi",sans-serif;font-size:15px;font-weight:700}
+.ring circle:first-child{stroke:#5eead466}
+.ring circle:last-child{fill:#062a2c;stroke:#5eead4}
+#needle polygon:first-child{fill:#ffb347}
+#needle polygon:last-child{fill:#5eead4}
+h1,h2,h3,.pledge,.rule b,.st text{font-family:"Lalezar","Tajawal",sans-serif;font-weight:400;letter-spacing:.3px}
+h1{background-image:linear-gradient(90deg,#7cc4e8,#f2a38b,#f0cf7a,#9fd3a8,#b9a8e8,#7cc4e8);background-size:400% 100%;font-size:clamp(46px,9vw,80px);line-height:1.3;filter:drop-shadow(0 4px 14px #0006)}
+@keyframes sh{to{background-position:-400% 0}}
+h2{font-size:clamp(34px,6vw,50px);text-shadow:0 3px 0 #0004,0 0 24px color-mix(in srgb,var(--ac) 45%,transparent)}
+h3{font-size:25px}
+.hd{display:flex;align-items:center;gap:14px;margin-bottom:16px;border-bottom:3px solid var(--ac);padding-bottom:8px}
+.hd h2{margin:0;border:0;padding:0;flex:1}
+.ic{flex:none;width:76px;height:76px;color:var(--ac);filter:drop-shadow(0 0 10px color-mix(in srgb,var(--ac) 60%,transparent))}
+.ic svg{width:100%;height:100%;overflow:visible;animation:fl 3.2s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-7px) rotate(4deg)}}
+.gr{transform-origin:40px 40px;animation:spin 6s linear infinite}
+.pu{transform-origin:40px 40px;animation:pu 1.6s ease-in-out infinite}
+@keyframes pu{50%{transform:scale(1.3)}}
+.fm{transform-origin:40px 64px;animation:fk .25s infinite alternate}
+@keyframes fk{to{transform:scaleY(1.6)}}
+#panel{background:color-mix(in srgb,var(--bg2) 88%,transparent);border:2px solid color-mix(in srgb,var(--ac) 55%,transparent);box-shadow:0 0 40px color-mix(in srgb,var(--ac) 22%,transparent)}
+.card{background:color-mix(in srgb,var(--ac) 10%,var(--bg));border:1px solid color-mix(in srgb,var(--ac) 35%,transparent);border-top:4px solid var(--ac)}
+.card:hover{transform:translateY(-6px) rotate(-1deg);box-shadow:0 10px 26px color-mix(in srgb,var(--ac) 30%,transparent)}
+.chips span{background:color-mix(in srgb,var(--ac) 18%,transparent);border-color:color-mix(in srgb,var(--ac) 55%,transparent)}
+.rule b{background:var(--ac);color:var(--bg);font-size:22px;box-shadow:0 0 0 4px color-mix(in srgb,var(--ac) 25%,transparent)}
+.pledge{color:var(--ac);font-size:26px}
+.st circle{stroke:var(--sc);fill:var(--bg2)}
+.st:hover circle,.st.on circle{fill:var(--sc);stroke:var(--sc)}
+.st.on text,.st:hover text{fill:var(--bg)}
+.st text{font-size:19px}
+.st.on circle{filter:drop-shadow(0 0 12px var(--sc));transform-box:fill-box;transform-origin:center;animation:pl 1.4s ease-in-out infinite alternate}
+@keyframes pl{to{transform:scale(1.14)}}
+#needle polygon:first-child{fill:var(--ac)}
+#needle polygon:last-child{fill:var(--mut)}
+.ring circle:first-child{stroke:var(--ac)}
+.ring circle:last-child{stroke:var(--ac);fill:var(--bg)}
+#compass>circle{fill:var(--ac)}
+.orb{transform-origin:200px 200px;animation:spin 8s linear infinite}
+.blob{position:fixed;border-radius:50%;filter:blur(70px);opacity:.3;pointer-events:none;background:var(--ac);transition:background 1.2s;animation:dr 16s ease-in-out infinite alternate}
+@keyframes dr{to{transform:translate(60px,-80px) scale(1.3)}}
+.sp{position:fixed;width:9px;height:9px;border-radius:50%;pointer-events:none;z-index:9;animation:bu .9s ease-out forwards}
+@keyframes bu{to{transform:translate(var(--dx),var(--dy)) scale(0);opacity:0}}
+body{background:linear-gradient(#ffffff0a,#0000004d) fixed,color-mix(in srgb,var(--ac) 16%,#151c21);transition:background-color 1.2s}
+.stars,.blob{display:none}
+h1{background-image:none;-webkit-text-fill-color:var(--ac);color:var(--ac);animation:none;filter:none}
+h2{text-shadow:none;color:var(--ac)}
+.ic{filter:none}
+#panel{background:color-mix(in srgb,var(--ac) 9%,#1a2227);border:1px solid color-mix(in srgb,var(--ac) 40%,transparent);box-shadow:none}
+.card{background:color-mix(in srgb,var(--ac) 8%,#151c21)}
+.card:hover{box-shadow:0 6px 16px #0004}
+.rule b{box-shadow:none}
+.st.on circle{filter:none}
+.ring circle:last-child{fill:#151c21}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.w,.rule,.card,.chips span{opacity:1!important;filter:none!important;transform:none!important}}
+</style></head><body><div class="stars"></div><div class="blob" style="width:340px;height:340px;top:-80px;right:-80px"></div><div class="blob" style="width:280px;height:280px;bottom:5%;left:-90px;animation-delay:-6s"></div><div class="blob" style="width:220px;height:220px;top:45%;right:10%;opacity:.15;animation-delay:-11s"></div>
+<header><h1>🧭 البوصلة القيادية</h1><p>فريق زيارات Mix إطعام · اضغط على أي محطة لتوجّه البوصلة</p></header>
+<div class="wrap">
+<svg id="compass" viewBox="0 0 400 400" aria-label="بوصلة">
+<g class="ring"><circle cx="200" cy="200" r="120" fill="none" stroke="#e8b94a55" stroke-dasharray="2 8" stroke-width="6"/><circle cx="200" cy="200" r="100" fill="#0b1426" stroke="#e8b94a" stroke-width="2"/></g>
+<g class="orb"><circle cx="200" cy="80" r="5" fill="var(--ac)"/></g><g class="orb" style="animation-duration:14s;animation-direction:reverse"><circle cx="200" cy="92" r="4" fill="#fff" opacity=".7"/></g><g id="needle"><polygon points="200,95 212,200 188,200" fill="#e8b94a"/><polygon points="200,305 212,200 188,200" fill="#5a6e92"/></g>
+<circle cx="200" cy="200" r="9" fill="#e8b94a"/>
+<g id="sts"></g></svg>
+<div id="panel"></div></div>
+<footer>قُد نفسك أولًا، لتستطيع أن تؤثر في الآخرين وتترك أثرًا طيبًا</footer>
+<script>
+var COL=["#8fb5c9","#d4a595","#9dbfa5","#b3a7cf","#d8c28e"];
+var S=[
+{n:"رؤيتنا",q:"إلى أين نريد أن نصل؟",t:"v"},
+{n:"قواعدنا",q:"ما الذي تعلمناه؟",t:"r"},
+{n:"أدواتنا",q:"كيف نقود أنفسنا؟",t:"o"},
+{n:"ميثاقنا",q:"ما الذي نتعهد عليه؟",t:"c"},
+{n:"انطلاقنا",q:"ماذا سنفعل؟",t:"p"}];
+var VIS="أن نصبح فريقًا واعيًا، مبادرًا، يمتلك أفراده القدرة على قيادة أنفسهم بوعي وإرادة، والتحرر من السلوكيات والأفكار السلبية، وتحويل قدراتهم إلى أفعال وإنجازات، ويعمل بروح المسؤولية والإيجابية والتواصل الفعّال؛ ليكون كل فرد فيه قائدًا لنفسه، ومؤثرًا فيمن حوله، وصانعًا لأثر حقيقي ومستدام في حياة الناس، وسببًا في نشر الخير والإحسان والتمكين.";
+var PIL=[
+["قادة لأنفسهم","يتحملون مسؤولية اختياراتهم وقراراتهم|يعرفون نقاط قوتهم ويطورون ضعفهم|يضبطون النفس والمشاعر ويوجهونها|دافعهم ذاتي ويبادرون دون انتظار من يدفعهم"],
+["واعون ومتحررون من السلبية","يفكرون بوعي ولا ينساقون وراء كل فكرة أو شعور|يتخلون عن التسويف والكسل والتبرير والشكوى ودور الضحية|لا يقارنون أنفسهم ولا يستسلمون للإحباط أو الخوف من الفشل|يستبدلون التفكير السلبي بعقلية الحلول"],
+["أصحاب إرادة وعزيمة","يحولون الرغبات إلى أهداف وخطوات عملية|يمتلكون الإصرار والصبر|لا يجعلون غياب الحماس سببًا للتوقف|يتجاوزون حدودهم ويسعون للتطور المستمر"],
+["متقنون ومنظمون","يحترمون وقتهم ووقت الآخرين ويحددون أولوياتهم|يخططون ويميزون بين الإنجاز والانشغال|يلتزمون بما يُسند إليهم|يتخلصون من مضيعات الوقت ويهتمون بجودة الإنجاز"],
+["متواصلون ومؤثرون","يحسنون الاستماع والتعبير|يتقبلون الاختلاف باحترام|يتعاونون ويؤمنون أن نجاح الفريق مسؤولية مشتركة|يقنعون ويحفزون ويتركون انطباعًا طيبًا"],
+["إيجابيون ومرنون","ينظرون للتحديات كفرص للتعلم|لا يسمحون للخوف أن يمنعهم من التقدم|يتعاملون مع الإخفاق كتجربة|ينشرون روح الأمل والتشجيع"],
+["صانعون للأثر ومتعلمون","يستشعرون قيمة دورهم مهما كان بسيطًا|يسعون لترك أثر طيب في حياة الناس|يؤمنون أن التطوير رحلة مستمرة|يحولون المعرفة إلى سلوك يومي"]];
+var RUL=["ابدأ بقيادة نفسك؛ تخلّص من سلبياتك، وتحمّل مسؤوليتك، وحوّل نواياك إلى أفعال.","واجه خوفك ولا تستسلم لشكواك؛ فالقائد يحوّل التحديات إلى فرص للتعلم والنجاح.","لا تنتظر الحماس لتستمر؛ اجعل من عثراتك خبرة، ومن إنجازاتك الصغيرة دافعًا للمضي قدمًا.","اجعل رضا الله غايتك؛ ولا تجعل مدح الناس أو ذمهم مقياسًا لقيمتك، وكن مصدر تحفيزك.","كن صاحب فعل لا مجرد رد فعل؛ فالقائد يبادر بوعي، ولا تسيّره الأحداث.","آمن بقدراتك وطوّرها؛ فالثقة الحقيقية تُترجم إلى انضباط وعمل وإنجاز.","أدر وقتك بوعي؛ ابدأ بالأهم، ووجّه جهدك نحو ما يحقق النتائج ويصنع الفارق.","أتقن فن التواصل؛ استمع لتفهم، وتحدث باحترام، وافهم الآخرين قبل أن تسعى للتأثير فيهم.","كن مرنًا في تفكيرك؛ أدر أفكارك، وأحسن النظر للأحداث، وتكيّف مع المتغيرات دون أن تفقد هدفك.","امتلك زمام انفعالك؛ فالقوة الحقيقية أن تضبط نفسك قبل أن تتصرف، وتختار ردك بدلًا من أن تندم عليه."];
+var TOO=[
+["أولًا: التخلص من معوقات القيادة الذاتية","المواجهة والاعتراف بالذات|الاستقالة الطواعية|تحمل المسؤولية|التعامل مع الإحباط"],
+["ثانيًا: تقوية القلب والتحفيز الذاتي","حسن الظن بالله|حماية القلب|التحفيز الذاتي|الاستعانة بالله"],
+["ثالثًا: الثقة بالنفس والإيجابية","الاعتقاد السليم|الثقة بالله وبالقدرات|المرونة|تغيير طريقة النظر للأحداث|احترام الذات"],
+["رابعًا: الإرادة والانضباط","أهداف واضحة ومحددة|تحويل الأهداف لخطوات|المبادرة|البدء بالصعب والمهم|الاستمرار رغم الفتور|مراجعة الأخطاء دون جلد ذات|استبدال العادات السلبية"],
+["خامسًا: إدارة الذات والوقت","تحديد الأولويات|التخطيط SMART|تقسيم المهام|إدارة المشتتات|الالتزام بالمواعيد|الخطط البديلة A وB وC|قاعدة 80/20"],
+["سادسًا: التواصل الراقي والتأثير","الإنصات الفعال|احترام الآخرين|اختيار الكلمات ونبرة الصوت|عدم شخصنة الخلافات|المرونة ونقاط الاتفاق|الاعتذار وتقديم الأعذار|الثناء الصادق|الأفعال الواعية لا ردود الأفعال"],
+["سابعًا: اتخاذ القرار وتحمل المسؤولية","مواجهة المشكلة|جمع المعرفة|التفكير في البدائل|القرار في الوقت المناسب|تحمل النتائج|الانتقال من التمني إلى التنفيذ"]];
+var CH=[
+["القيادة الذاتية","نتحمل مسؤولية قراراتنا وأفعالنا|نعترف بأخطائنا ونسعى لإصلاحها|نبادر دون انتظار توجيه الآخرين"],
+["التغيير والإيجابية","نتخلى عن التسويف والكسل واختلاق الأعذار|نستبدل الشكوى بالبحث عن الحلول|لا نستسلم للإحباط أو الخوف"],
+["الإخلاص والإحسان","نخلص النية لله في أعمالنا|نتقن ما نُكلف به|نحرص على نفع الآخرين"],
+["الأخوة والعمل الجماعي","نحترم بعضنا ونقدر اختلافاتنا|نساند بعضنا ونتشارك النجاح|نقدم مصلحة الفريق ونحافظ على وحدته"],
+["التعلم والتطوير","نحرص على التعلم المستمر|نتقبل النقد ونتعلم من أخطائنا|نسعى دائمًا إلى تطوير أنفسنا"],
+["صناعة الأثر","نجعل وجودنا مصدرًا للخير والنفع|نترك أثرًا طيبًا في حياة الآخرين|نستمر في العطاء دون انتظار مقابل"]];
+var PLAN=["الاستقالة من الصفات السلبية: سلبية ولامبالاة، مماطلة وتسويف، الخوف، الاعتراض، دور الضحية، الإحباط، التسخط والادعاء","مواجهة المشكلات","تعزيز الذات وتقوية القلب بالتحفيز","كتابة أهداف واضحة وقريبة وتقسيمها لأهداف صغيرة","التقييم الذاتي"];
+function card(a,i){return '<div class="card" onclick="this.classList.toggle(\'open\')"><h3>'+(i!=null?(i+1)+'. ':'')+a[0]+'</h3><small>اضغط للتفاصيل</small><ul>'+a[1].split('|').map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul></div>'}
+var R={
+v:function(){return '<p style="font-size:18px">'+VIS+'</p><h3>نطمح أن نكون فريقًا أفراده:</h3><div class="grid">'+PIL.map(card).join('')+'</div>'},
+r:function(){return RUL.map(function(x,i){return '<div class="rule" style="animation-delay:'+i*.12+'s"><b>'+(i+1)+'</b><span>'+x+'</span></div>'}).join('')},
+o:function(){return '<p class="q">القيادة الحقيقية تبدأ من قيادة الإنسان لنفسه: توجيه أفكاره، وضبط مشاعره، وإدارة سلوكه، وتحمل مسؤولية قراراته. أدوات مستخلصة من دبلومة صناعة القائد:</p><div class="grid">'+TOO.map(function(a){return '<div class="card open"><h3>'+a[0]+'</h3><div class="chips">'+a[1].split('|').map(function(x){return'<span>'+x+'</span>'}).join('')+'</div></div>'}).join('')+'</div><p class="pledge">قيادة النفس منظومة متكاملة: اعتقاد ← قلب وتحفيز ← ثقة وإيجابية ← إرادة وانضباط ← تواصل ومسؤولية</p>'},
+c:function(){return '<p class="q">نتعهد أمام الله وأنفسنا وفريقنا بأن نحول رؤيتنا إلى أفعال، وأدواتنا إلى سلوك يومي:</p><div class="grid">'+CH.map(card).join('')+'</div><h3 style="margin-top:18px">عهدنا</h3><p>نتعهد أن نكون فريقًا صادقًا في التغيير، مخلصًا في العمل، أمينًا في المسؤولية، متعاونًا في مسيرته، ومبادرًا في نشر الخير. ألا تكون رؤيتنا مجرد كلمات، ولا أدواتنا مجرد معلومات، بل نحولها معًا إلى أفعال وممارسات يومية.</p><p class="pledge">نقود أنفسنا بوعي، ونعمل بإحسان، ونتعاون بمسؤولية، ونترك أثرًا يستحق أن يبقى.</p>'},
+p:function(){return PLAN.map(function(x,i){return '<div class="rule" style="animation-delay:'+i*.15+'s"><b>'+(i+1)+'</b><span>'+x+'</span></div>'}).join('')}};
+var g=document.getElementById('sts'),nd=document.getElementById('needle'),pn=document.getElementById('panel'),els=[];
+S.forEach(function(s,i){var a=i*72,r=(a-90)*Math.PI/180,x=200+165*Math.cos(r),y=200+165*Math.sin(r);
+var e=document.createElementNS('http://www.w3.org/2000/svg','g');e.setAttribute('class','st');e.style.setProperty('--sc',COL[i]);
+e.innerHTML='<circle cx="'+x+'" cy="'+y+'" r="33"/><text x="'+x+'" y="'+(y+5)+'">'+s.n+'</text>';
+e.onclick=function(ev){burst(ev.clientX,ev.clientY,COL[i]);go(i)};g.appendChild(e);els.push(e)});
+var SV='<svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">',IC=[SV+'<path d="M6 40Q40 6 74 40Q40 74 6 40Z"/><circle cx="40" cy="40" r="10" fill="currentColor" class="pu"/></svg>',SV+'<path d="M12 14H36Q40 14 40 18V66Q40 62 36 62H12ZM68 14H44Q40 14 40 18V66Q40 62 44 62H68Z"/><path d="M20 28H32M20 38H32M48 28H60M48 38H60"/></svg>',SV+'<circle cx="40" cy="40" r="20" stroke-dasharray="8 6.3" stroke-width="12" class="gr"/><circle cx="40" cy="40" r="8"/></svg>',SV+'<path d="M40 8L68 18V40C68 56 56 68 40 74C24 68 12 56 12 40V18Z"/><path d="M27 40L36 49L54 30" class="pu"/></svg>',SV+'<path d="M40 6C54 20 56 40 50 58H30C24 40 26 20 40 6Z"/><circle cx="40" cy="30" r="6"/><path d="M30 50L18 62V48L30 38M50 50L62 62V48L50 38"/><path d="M34 64Q40 80 46 64" stroke="#e0b07a" class="fm"/></svg>'];
+function burst(x,y,c){for(var k=0;k<18;k++){var d=document.createElement('i'),a=k/18*6.283,r=60+Math.random()*70;d.className='sp';d.style.cssText='left:'+x+'px;top:'+y+'px;background:'+c+';--dx:'+Math.cos(a)*r+'px;--dy:'+Math.sin(a)*r+'px';document.body.appendChild(d);setTimeout(function(e){e.remove()},950,d)}}
+function go(i){els.forEach(function(e,j){e.classList.toggle('on',i==j)});
+nd.style.transform='rotate('+(i*72+720)+'deg)';document.documentElement.style.setProperty('--ac',COL[i]);
+var s=S[i];pn.style.animation='none';pn.offsetHeight;pn.style.animation='';
+pn.innerHTML='<div class="hd"><div class="ic">'+IC[i]+'</div><h2>'+s.n+' | '+s.q+'</h2></div>'+R[s.t]();fx();
+if(location.hash!='#'+i)try{history.replaceState(null,'','#'+i)}catch(e){}}
+function fx(){pn.querySelectorAll('h2,p,.rule span').forEach(function(el){if(el.childNodes.length!=1||el.firstChild.nodeType!=3)return;var base=el.tagName=='SPAN'?Array.prototype.indexOf.call(el.parentNode.parentNode.children,el.parentNode)*120+250:(el.tagName=='H2'?0:300);el.innerHTML=el.textContent.split(' ').map(function(w,i){return '<span class="w" style="--d:'+(base+i*45)+'">'+w+'</span>'}).join(' ')});pn.querySelectorAll('.card').forEach(function(c,i){c.style.setProperty('--i',i);c.querySelectorAll('.chips span').forEach(function(s,j){s.style.setProperty('--c',j)})})}
+var h=parseInt(location.hash.slice(1));go(h>=0&&h<5?h:0);
+</script></body></html>
